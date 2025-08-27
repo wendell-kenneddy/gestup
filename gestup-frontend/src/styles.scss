@@ -86,11 +86,16 @@ summary {
 }
 
 :root {
-  --dark-blue: #0d0d0e;
-  --text: #c8c5c1;
+  --dark-blue: rgb(13, 13, 14);
+  --text: #fff8f0;
+  --light-purple: #a79bde;
+  --mid-purple: rgb(91, 71, 192);
+  --mid-purple-o3: #5b47c04d;
+  --dark-purple: #242038;
+  --surface: rgba(217, 217, 217, 0.08);
 }
 
 body {
   background-color: var(--dark-blue);
-  color: #fff;
+  color: var(--text);
 }
