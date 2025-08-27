@@ -5,3 +5,47 @@ header {
   justify-content: center;
   width: 100%;
 }
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.interactions {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.toolbar {
+  background: var(--surface);
+  height: 2.5rem;
+  padding: 0 1rem;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.notifications,
+.settings {
+  border: 1px solid var(--mid-purple);
+  padding: 0.25rem;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile {
+  background: var(--mid-purple-o3);
+  height: 2.5rem;
+  padding: 0 1rem;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
